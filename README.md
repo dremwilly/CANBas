@@ -1,8 +1,8 @@
 # CANBas
-a simple Basic Interpreter for Windows (Console)  for the PEAK-System CAN Adapters (PCAN-USB, PCAN-PCIe etc.)
+A simple Basic Interpreter for Windows (Console)  for the PEAK-System CAN Adapters (PCAN-USB, PCAN-PCIe etc.)
 Based on the C-Interpreter from H.Schildt
 The program was originally published in Dr. Dobb's Journal in August, 1989 entitled "Building your own C interpreter"
-http://www.drdobbs.com/cpp/building-your-own-c-interpreter/184408184 
+http://www.drdobbs.com/cpp/building-your-own-c-interpreter/184408184 (link is no longer available)
 
 New features: 
 change syntax to run Basic Keywords, use console features like goto xy, set color etc.
